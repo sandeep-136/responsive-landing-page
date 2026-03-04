@@ -1,0 +1,100 @@
+html{
+    scroll-behavior:smooth;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(10px);
+    transition:0.3s;
+    z-index:1000;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin:0 15px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#ffd60a;
+}
+
+/* ================= SECTIONS ================= */
+
+.section{
+    min-height:100vh;
+    padding:100px 50px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+
+    opacity:0;
+    transform:translateY(50px);
+    transition:0.6s ease;
+}
+
+/* Different Colors */
+
+.home{
+    background:linear-gradient(135deg,#1abc9c,#16a085);
+}
+
+#about{
+    background:linear-gradient(135deg,#3498db,#2c3e50);
+}
+
+#services{
+    background:linear-gradient(135deg,#9b59b6,#6c3483);
+}
+
+#contact{
+    background:linear-gradient(135deg,#e74c3c,#922b21);
+}
+.btn{
+    margin-top:20px;
+    padding:12px 25px;
+    background:#ffd60a;
+    color:black;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+}
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
